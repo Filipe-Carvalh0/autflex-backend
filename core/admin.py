@@ -1,3 +1,6 @@
 from django.contrib import admin
+from .models import Product, ProductRawMaterial, RawMaterial
 
-# Register your models here.
+admin.site.register(Product)
+admin.site.register(RawMaterial)
+admin.site.register(ProductRawMaterial)

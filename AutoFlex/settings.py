@@ -68,7 +68,7 @@ DATABASES = {
         'ENGINE': 'mysql.connector.django',
         'NAME': 'db_inventory',
         'USER': 'root',
-        'PASSWORD': '',
+        'PASSWORD': 'teste@123',
         'HOST': 'localhost',
         'PORT': '3306',
     }

@@ -1,3 +1,22 @@
 from django.shortcuts import render
+from rest_framework.viewsets import ModelViewSet
+from .models import Product, RawMaterial, ProductRawMaterial
+from .serializers import (
+    ProductSerializer,
+    RawMaterialSerializer,
+    ProductRawMaterialSerializer
+)
 
-# Create your views here.
+class ProductViewSet(ModelViewSet):
+    queryset = Product.objects.all()
+    serializer_class = ProductSerializer
+
+
+class RawMaterialViewSet(ModelViewSet):
+    queryset = RawMaterial.objects.all()
+    serializer_class = RawMaterialSerializer
+
+
+class ProductRawMaterialViewSet(ModelViewSet):
+    queryset = ProductRawMaterial.objects.all()
+    serializer_class = ProductRawMaterialSerializer
