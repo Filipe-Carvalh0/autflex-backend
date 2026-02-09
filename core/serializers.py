@@ -14,6 +14,10 @@ class RawMaterialSerializer(serializers.ModelSerializer):
 
 
 class ProductRawMaterialSerializer(serializers.ModelSerializer):
+    
+    raw_material_name = serializers.CharField(source='raw_material.name', read_only=True)
+    product_name = serializers.CharField(source='product.name', read_only=True)
+
     class Meta:
         model = ProductRawMaterial
-        fields = '__all__'
+        fields = ['id', 'product', 'raw_material', 'quantity_required', 'raw_material_name', 'product_name']
